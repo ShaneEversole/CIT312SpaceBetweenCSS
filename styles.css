@@ -1,0 +1,131 @@
+
+
+body{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: #7a0636;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo img{
+    height: 55px;
+}
+.navigation{
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+}
+.navigation a{
+    text-decoration: none;
+    color: white;
+}
+
+.wrapper{
+    width: 100%;
+    height: 100%;
+    
+}
+.splash{
+    background-image: url(assets/images/marvels-guardians-of-the-galaxy-4k-wallpaper-3840x2160-uhdpaper.com-533.1_a.jpg);
+    background-size: cover;
+    height: 650px;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.splashContent{
+    color: white;
+    text-align: center;
+    font-size: large;
+}
+.full{
+    background-color: #a8a9fc;
+    padding: 40px 80px;
+}
+.full p{
+    text-align: center;
+    padding: 90px;
+    font-size: 18px;
+    margin: 0;
+}
+.content{
+    background-color: #594596;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  
+
+}
+.box{
+ background-color: #a8a9fc;
+  width: 450px;
+  padding: 20px;
+  margin: 25px 0;
+  text-align: center;
+  border-radius: 8px;
+
+  
+}
+.imgBox {
+  height: 220px;
+  margin-bottom: 15px;
+  border: 2px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.imgBox img {
+  max-width: 100%;
+  max-height: 100%;
+ object-fit: cover;
+}
+.box h1 {
+  margin: 10px 0 5px;
+}
+
+.box h3 {
+  margin: 0;
+  font-weight: normal;
+  font-size: 15px;
+}
+
+footer {
+  background-color: #7a0636;
+  color: white;
+  padding: 18px 40px;
+}
+
+
+.links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+
+.copyright {
+  text-align: center;
+}
+
+.copyright p {
+  margin: 0;
+  font-size: 14px;
+}
